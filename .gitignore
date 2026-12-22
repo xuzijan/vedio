@@ -1,0 +1,37 @@
+# Local service configuration and provider exports
+.env
+.env.*
+!.env.example
+.envrc
+*.csv
+*.key
+*.pem
+.local/
+secrets/
+config/local.*
+config/*.local.*
+*.log
+
+# Private work and generated assets
+data/
+runs/
+outputs/
+artifacts/
+local/
+*.mp4
+*.mov
+*.webm
+*.pptx
+
+# Tools and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

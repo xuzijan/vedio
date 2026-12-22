@@ -1,0 +1,6 @@
+{
+  "groups": {
+    "sample": ["object-01", "object-02"]
+  },
+  "repeats": 2
+}
